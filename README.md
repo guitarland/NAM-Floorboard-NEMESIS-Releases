@@ -7,11 +7,11 @@
 
 ## Downloads (Free Demo & PRO Upgrade)
 
-Download the single installer for your operating system from the **[V2.0.0 Release Page](https://github.com)**:
+Download the single installer for your operating system from the **[V2.0.0 Release Page](https://github.com/guitarland/NAM-Floorboard-NEMESIS-Releases/releases/tag/V2.0.1)**:
 
 | Platform | Installer | Formats Included |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `NAM_Floorboard_NEMESIS_Setup_v2.0.0.exe` (~42.1 MB) | Standalone (`.exe`) + `VST3` + Multilingual Manual |
+| **Windows 10 / 11 (x64)** | `NAM_Floorboard_NEMESIS_Setup_v2.0.1.exe` (~42.1 MB) | Standalone (`.exe`) + `VST3` + Multilingual Manual |
 | **macOS 11+ (Apple Silicon & Intel)** | `NAM_Floorboard_NEMESIS_v2.0.0_macOS.dmg` (~53.9 MB) | Standalone (`.app`) + `VST3` + `AU` + Multilingual Manual |
 
 > **One Installer for Demo & PRO:** The software launches in **Demo Mode** (unlimited time, zero audio dropouts) and unlocks permanently into the **Full PRO Version** once you enter your personal RSA license key.
