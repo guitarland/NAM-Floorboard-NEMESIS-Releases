@@ -7,7 +7,7 @@
 
 ## Downloads (Free Demo & PRO Upgrade)
 
-Download the single installer for your operating system from the **[V2.0.0 Release Page](https://github.com/guitarland/NAM-Floorboard-NEMESIS-Releases/releases/tag/V2.0.1)**:
+Download the single installer for your operating system from the **[V2.0.1 Release Page](https://github.com/guitarland/NAM-Floorboard-NEMESIS-Releases/releases/tag/V2.0.1)**:
 
 | Platform | Installer | Formats Included |
 | :--- | :--- | :--- |
@@ -37,7 +37,7 @@ Download the single installer for your operating system from the **[V2.0.0 Relea
 ## Quick Installation
 
 ### Windows
-1. Run `NAM_Floorboard_NEMESIS_Setup_v2.0.0.exe`.
+1. Run `NAM_Floorboard_NEMESIS_Setup_v2.0.1.exe`.
 2. Select your **ASIO** audio driver (`64–128` samples recommended) in **Audio / ASIO**, or rescan VST3 plugins in your DAW.
 
 ### macOS (Apple Silicon M1–M4 & Intel)
