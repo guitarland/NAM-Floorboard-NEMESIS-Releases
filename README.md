@@ -11,8 +11,8 @@ Download the single installer for your operating system from the **[V2.0.1 Relea
 
 | Platform | Installer | Formats Included |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `NAM_Floorboard_NEMESIS_Setup_v2.0.1.exe` (~42.1 MB) | Standalone (`.exe`) + `VST3` + Multilingual Manual |
-| **macOS 11+ (Apple Silicon & Intel)** | `NAM_Floorboard_NEMESIS_v2.0.0_macOS.dmg` (~53.9 MB) | Standalone (`.app`) + `VST3` + `AU` + Multilingual Manual |
+| **Windows 10 / 11 (x64)** | `NAM_Floorboard_NEMESIS_Setup_v2.0.1.exe` (~19.0 MB) | Standalone (`.exe`) + `VST3` + Multilingual Manual |
+| **macOS 11+ (Apple Silicon & Intel)** | `NAM_Floorboard_NEMESIS_v2.0.1_macOS.dmg` (~53.9 MB) | Standalone (`.app`) + `VST3` + `AU` + Multilingual Manual |
 
 > **One Installer for Demo & PRO:** The software launches in **Demo Mode** (unlimited time, zero audio dropouts) and unlocks permanently into the **Full PRO Version** once you enter your personal RSA license key.
 
@@ -41,7 +41,7 @@ Download the single installer for your operating system from the **[V2.0.1 Relea
 2. Select your **ASIO** audio driver (`64–128` samples recommended) in **Audio / ASIO**, or rescan VST3 plugins in your DAW.
 
 ### macOS (Apple Silicon M1–M4 & Intel)
-1. Open `NAM_Floorboard_NEMESIS_v2.0.0_macOS.dmg` and drag `.app` to **Applications**, `.vst3` to `/Library/Audio/Plug-Ins/VST3`, and `.component` to `/Library/Audio/Plug-Ins/Components`.
+1. Open `NAM_Floorboard_NEMESIS_v2.0.1_macOS.dmg` and drag `.app` to **Applications**, `.vst3` to `/Library/Audio/Plug-Ins/VST3`, and `.component` to `/Library/Audio/Plug-Ins/Components`.
 2. **First Launch (macOS Gatekeeper):** Right-click `NAM Floorboard NEMESIS.app` → **Open** → **Open**. To authorize the VST3/AU plugins in Logic Pro, Reaper, or Cubase, open **Terminal** and run:
    ```bash
    sudo xattr -cr "/Applications/NAM Floorboard NEMESIS.app" "/Library/Audio/Plug-Ins/VST3/NAM Floorboard NEMESIS.vst3" "/Library/Audio/Plug-Ins/Components/NAM Floorboard NEMESIS.component"
@@ -51,7 +51,7 @@ Download the single installer for your operating system from the **[V2.0.1 Relea
 
 ## Documentation (7 Languages in One PDF)
 
-* **[Complete User Manual v2.0.0 — Windows & macOS (EN / FR / ES / DE / IT / PT / JA) (PDF)](Docs/Nam%20Floorboard%20NEMESIS%20Win%20And%20Mac%20OS%20User%20Manual%20MULTILANG.pdf)** *(includes Demo Mode Guide, Windows & macOS Setup Guides, and the 144-Effect Encyclopedia with clickable sidebar bookmarks).*
+* **[Complete User Manual v2.0.1 — Windows & macOS (EN / FR / ES / DE / IT / PT / JA) (PDF)](Docs/Nam%20Floorboard%20NEMESIS%20Win%20And%20Mac%20OS%20User%20Manual%20MULTILANG.pdf)** *(includes Demo Mode Guide, Windows & macOS Setup Guides, and the 144-Effect Encyclopedia with clickable sidebar bookmarks).*
 
 ---
 
