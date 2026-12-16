@@ -1,7 +1,7 @@
 END USER LICENSE AGREEMENT (EULA) — NAM Floorboard NEMESIS
-Publisher: Nemesis Audio
+Publisher: Nemesis DSP
 
-1. GRANT OF LICENSE: Nemesis Audio grants you a personal, non-exclusive, non-transferable license to install and use NAM Floorboard NEMESIS (Standalone, VST3, AU).
+1. GRANT OF LICENSE: Nemesis DSP grants you a personal, non-exclusive, non-transferable license to install and use NAM Floorboard NEMESIS (Standalone, VST3, AU).
    - Demo Mode: Free to use on any computer without time limitation (34 core effects, NAM engine, Cab/IR, Tuner).
    - PRO License: Perpetual license bound to one (1) computer (Machine ID) upon activation with your personal RSA key.
 2. RESTRICTIONS: You may not reverse-engineer, decompile, disassemble, crack, redistribute, sublicense, rent, or resell the software or its license keys.
@@ -11,9 +11,9 @@ Publisher: Nemesis Audio
 --------------------------------------------------------------------------------
 
 CONTRAT DE LICENCE UTILISATEUR FINAL (CLUF) — NAM Floorboard NEMESIS
-Éditeur : Nemesis Audio
+Éditeur : Nemesis DSP
 
-1. CONCESSION DE LICENCE : Nemesis Audio vous concède une licence personnelle, non exclusive et non transférable d'installation et d'utilisation de NAM Floorboard NEMESIS (Standalone, VST3, AU).
+1. CONCESSION DE LICENCE : Nemesis DSP vous concède une licence personnelle, non exclusive et non transférable d'installation et d'utilisation de NAM Floorboard NEMESIS (Standalone, VST3, AU).
    - Mode Démo : Utilisation gratuite sans limite de durée (34 effets essentiels, moteur NAM, Cab/IR, Accordeur).
    - Licence PRO : Licence perpétuelle liée à un (1) ordinateur (Machine ID) après activation par clé RSA personnelle.
 2. RESTRICTIONS : Il est strictement interdit de décompiler, désassembler, contourner la protection RSA, redistribuer, louer ou revendre le logiciel ou ses clés de licence.
