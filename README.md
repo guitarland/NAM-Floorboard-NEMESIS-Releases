@@ -7,7 +7,7 @@
 
 ## Downloads (Free Demo & PRO Upgrade)
 
-Download the single installer for your operating system from the **[V2.0.0 Release Page](https://https://github.comNAM-Floorboard-NEMESIS-Releases/releases/tag/V2.0.0)**:
+Download the single installer for your operating system from the **[V2.0.0 Release Page](https://github.com)**:
 
 | Platform | Installer | Formats Included |
 | :--- | :--- | :--- |
