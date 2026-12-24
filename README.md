@@ -28,10 +28,10 @@ Download the single installer for your operating system from the **[V3.0.0 Relea
 | **20-Slot Modular Routing (Series, Parallel A//B, Split)** | Included | Included |
 | **TONE3000 Cloud Browser & MIDI Learn** | Included | Included |
 | **48 Factory Presets (`A01–D12`) & 40 Factory Models** | Included | Included |
-| **Effects Library** | **34 Essential Core Effects** | **All 144 Effects** (Synths, Granular, Shimmer, Whammy, Bass Rigs) |
+| **Effects Library** | **34 Essential Core Effects** | **All 159 Effects** (+15 new in v3.0 PRO: Synths, Granular, Shimmer, Whammy, Bass Rigs, Dual Cab IR, Crystal Delay) |
 | **4-Track Stereo Looper (5 min/track, WAV I/O)** | Locked `[PRO]` | Unlocked |
 | **Multi-Meter Built-in Metronome** | Locked `[PRO]` | Unlocked |
-| **Snapshots per Preset** | Snapshot 1 | **All 4 Snapshots (SNAP 1–4)** |
+| **Snapshots per Preset** | Snapshot 1 | **All 8 Snapshots (SNAP 1–8)** |
 
 ---
 
@@ -53,7 +53,7 @@ Download the single installer for your operating system from the **[V3.0.0 Relea
 ## Documentation
 
 * **[v3.0 PRO User Manual (EN) (PDF)](Docs/NAM_Floorboard_NEMESIS_v3.0_PRO_User_Manual_EN.pdf)**
-* **[Complete User Manual — Windows & macOS (EN / FR / ES / DE / IT / PT / JA) (PDF)](Docs/Nam%20Floorboard%20NEMESIS%20Win%20And%20Mac%20OS%20User%20Manual%20MULTILANG.pdf)** *(includes Demo Mode Guide, Windows & macOS Setup Guides, and the 144-Effect Encyclopedia with clickable sidebar bookmarks).*
+* **[Complete User Manual — Windows & macOS (EN / FR / ES / DE / IT / PT / JA) (PDF)](Docs/Nam%20Floorboard%20NEMESIS%20Win%20And%20Mac%20OS%20User%20Manual%20MULTILANG.pdf)** *(includes Demo Mode Guide, Windows & macOS Setup Guides, and the Effect Encyclopedia with clickable sidebar bookmarks).*
 
 ---
 
