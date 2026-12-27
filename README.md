@@ -60,5 +60,5 @@ Download the single installer for your operating system from the **[V3.0.0 Relea
 ## PRO License Activation
 
 1. Click the gold **DEMO - Activate** button in the top-right corner of the app and click **Copy Machine ID**.
-2. Contact **Nemesis DSP** with your e-mail address and **Machine ID** to receive your perpetual RSA license key.
+2. Contact **Nemesis DSP** with your e-mail address and **Machine ID** to receive your perpetual license key.
 3. Enter your e-mail in the activation dialog and click **Paste Key & Activate**.
