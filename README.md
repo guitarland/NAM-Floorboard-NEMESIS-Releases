@@ -1,4 +1,4 @@
-# NAM Floorboard NEMESIS v3.0 PRO
+# NAM Floorboard NEMESIS v3.1 PRO
 
 **Ultra-Low-Latency 20-Slot Modular Neural Guitar & Bass Rig (Standalone, VST3 & Audio Unit)**  
 *Published by **Nemesis DSP***
