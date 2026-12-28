@@ -7,7 +7,7 @@
 
 ## Downloads (Free Demo & PRO Upgrade)
 
-Download the single installer for your operating system from the **[V3.1 Release Page](https://github.com/guitarland/NAM-Floorboard-NEMESIS-Releases/releases#release-V3.1)** *(previous release: **[V2.0.1](https://github.com/guitarland/NAM-Floorboard-NEMESIS-Releases/releases/tag/V2.1)**)*:
+Download the single installer for your operating system from the **[V3.1 Release Page](https://github.com/guitarland/NAM-Floorboard-NEMESIS-Releases/releases#release-V3.1)** *(previous release: **[V2.1](https://github.com/guitarland/NAM-Floorboard-NEMESIS-Releases/releases/tag/V2.1)**)*:
 
 | Platform | Installer | Formats Included |
 | :--- | :--- | :--- |
