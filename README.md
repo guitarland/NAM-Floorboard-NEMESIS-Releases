@@ -52,7 +52,7 @@ Download the single installer for your operating system from the **[V3.1 Release
 
 ## Documentation
 
-* **[v3.1 PRO User Manual (EN) (PDF)](Docs/NAM_Floorboard_NEMESIS_v3.0_PRO_User_Manual_EN.pdf)**
+* **[v3.1 PRO User Manual (EN) (PDF)](Docs/NAM_Floorboard_NEMESIS_v3.1_PRO_User_Manual_EN.pdf)**
 * **[Complete User Manual — Windows & macOS (EN / FR / ES / DE / IT / PT / JA) (PDF)](Docs/Nam%20Floorboard%20NEMESIS%20Win%20And%20Mac%20OS%20User%20Manual%20MULTILANG.pdf)** *(includes Demo Mode Guide, Windows & macOS Setup Guides, and the Effect Encyclopedia with clickable sidebar bookmarks).*
 
 ---
