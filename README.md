@@ -3,6 +3,14 @@
 **Ultra-Low-Latency 20-Slot Modular Neural Guitar & Bass Rig (Standalone, VST3 & Audio Unit)**  
 *Published by **Nemesis DSP***
 
+![NAM Floorboard NEMESIS v3.1 PRO](screenshots/v3/01_main_v3_20slots.png)
+
+## Latest Screenshots (v3.1 PRO & v2.1 Standard)
+
+| v2.1 Standard (14 Slots • Bank & 4 Presets) | In-Slot TONE3000 Cloud Browser |
+| :---: | :---: |
+| ![v2.1 Standard](screenshots/current_workspace.png) | ![TONE3000](screenshots/tone3000_slots.png) |
+
 ---
 
 ## Downloads (Free Demo & PRO Upgrade)
